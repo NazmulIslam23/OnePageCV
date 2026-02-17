@@ -1,0 +1,156 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background: #f4f6f8;
+    padding: 20px;
+}
+
+.cv {
+    max-width: 800px;
+    margin: auto;
+    display: block;
+}
+
+.header {
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.header h1 {
+    font-size: 32px;
+    letter-spacing: 1px;
+    margin-bottom: 6px;
+}
+
+.header-contact {
+    font-size: 14px;
+    color: #444;
+    margin-bottom: 14px;
+}
+
+.header-contact span a {
+    color: #1a73e8;
+    text-decoration: none;
+    margin: 0 6px;
+    font-weight: bold;
+}
+
+.header-contact span a:hover {
+    text-decoration: underline;
+}
+
+.divider {
+    margin: 10px 0 20px;
+    border: none;
+    height: 2px;
+    background: #555;
+    opacity: 0.6;
+}
+
+.small-divider {
+    margin: 8px 0;
+    border: none;
+    height: 2px;
+    background: #888;
+    opacity: 0.5;
+}
+
+.summary {
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 15px;
+    color: #444;
+}
+
+.box {
+    background: #ffffff;
+    padding: 14px;
+    border-radius: 8px;
+    border: 1px solid #e2e6ea;
+    margin-bottom: 16px;
+}
+
+h2 {
+    font-size: 17px;
+    margin-bottom: 8px;
+    padding-bottom: 4px;
+    border-bottom: 2px solid #555;
+    opacity: 0.85;
+}
+
+.edu-header {
+    display: flex;
+    justify-content: space-between;
+    font-size: 15px;
+    margin-bottom: 4px;
+}
+
+.edu-sub {
+    font-size: 14px;
+    margin-bottom: 6px;
+}
+
+.edu-list {
+    margin-left: 18px;
+}
+
+.edu-list li {
+    font-size: 14px;
+    margin-bottom: 5px;
+}
+
+.skill-list {
+    margin-left: 18px;
+}
+
+.skill-list li {
+    font-size: 14px;
+    margin-bottom: 6px;
+}
+
+.project-header {
+    display: flex;
+    justify-content: space-between;
+    font-size: 15px;
+    margin-top: 10px;
+}
+
+.project-tools {
+    font-size: 13.5px;
+    margin: 2px 0 6px;
+}
+
+.project-tools a {
+    margin-left: 6px;
+}
+
+.project-desc {
+    font-size: 14px;
+    font-style: italic;
+    margin-bottom: 6px;
+}
+
+.project-list {
+    margin-left: 18px;
+    margin-bottom: 10px;
+}
+
+.project-list li {
+    font-size: 14px;
+    margin-bottom: 5px;
+}
+
+a {
+    color: #1a73e8;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+a:hover {
+    text-decoration: underline;
+}
